@@ -14,3 +14,11 @@
 - Marketplace publication: NOT SUBMITTED.
 
 Static checks validate packaging only. They do not establish runtime interoperability, permissions, hosted account enablement, or marketplace acceptance.
+
+## 2026-12-22: FinOps sync (plugin 1.1.0)
+
+- Synced vendored skills to harness-skills `2b55866` (FinOps, #44): 71 -> 84 skills, 11 skill roots. New roots: `finops` (5 skills: ccm-anomaly-investigation, ccm-business-value-review, ccm-cost-categories, ccm-recommendations, ccm-views) and `unified-data-platform` (write-hql). New shared references: `references/ccm/`. The sync also brought in other upstream changes since `bc2236d` (Rego v1 policy skills, chaos-code-risk-scan, dependency-firewall, discover-harness, artifact registry skills, enable-code-coverage); review the upstream diff, not only the FinOps files.
+- PASS (static): `scripts/validate.py` with 84 skills, 209 upstream SHA-256 checks, 469 links and zero broken references; 62 cross-skill warnings refer to bundled siblings.
+- FinOps SKILL.md bodies are 10-18 KB, under the 24000-byte load limit. Skills over the limit and truncated per the 2026-10-20 `agy` result: dbops-changeset, exempt-vuln, plus (by size, not yet confirmed with `agy`) chaos-code-risk-scan (42144 B), create-sbom (24694 B) and configure-dast-scan (24014 B).
+- NOT RUN: `agy plugin validate .`, `agy plugin install .` and skill discovery for 84 skills (`agy` not available on the machine used for the sync). FinOps skills have not been exercised against an authenticated Harness account with CCM enabled.
+

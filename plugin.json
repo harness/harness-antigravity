@@ -1,13 +1,13 @@
 {
   "name": "harness-antigravity",
   "displayName": "Harness",
-  "version": "1.0.0",
-  "description": "Build and debug pipelines, manage deployments, investigate security findings, and operate Harness with connected tools and reusable workflow skills.",
+  "version": "1.1.0",
+  "description": "Build and debug pipelines, manage deployments, investigate security findings, analyze cloud costs with FinOps, and operate Harness with connected tools and reusable workflow skills.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "List recent failed pipelines in my Harness project and explain the failures.",
     "Create a CI pipeline for this repository and show me the YAML before saving.",
-    "Review deployment readiness for my Harness service."
+    "Investigate the biggest cloud cost anomalies in my Harness account and recommend savings."
   ],
   "category": "Developer Tools",
   "keywords": [
@@ -16,7 +16,9 @@
     "pipelines",
     "deployments",
     "security",
-    "feature-flags"
+    "feature-flags",
+    "finops",
+    "cloud-cost"
   ],
   "author": {
     "name": "Harness",
@@ -33,6 +35,8 @@
     "./skills/platform",
     "./skills/security",
     "./skills/observability-governance",
+    "./skills/finops",
+    "./skills/unified-data-platform",
     "./skills/agents"
   ],
   "mcpServers": "./mcp_config.json",
