@@ -1,6 +1,6 @@
 # Harness for Antigravity
 
-Connect Antigravity to Harness with hosted MCP and 71 bundled workflow skills for pipelines, deployments, security, feature flags, and platform operations.
+Connect Antigravity to Harness with hosted MCP and 84 bundled workflow skills for pipelines, deployments, security, feature flags, FinOps cloud cost management, and platform operations.
 
 ## Install using the Antigravity app
 
@@ -90,7 +90,7 @@ python3 scripts/select-connection.py hosted-oauth
 
 ## Included workflows
 
-See [SKILLS.md](SKILLS.md) for the 71 workflows. Skills, references, and templates are copied from [harness/harness-skills](https://github.com/harness/harness-skills); [skills-source.json](skills-source.json) records the exact revision and file hashes.
+See [SKILLS.md](SKILLS.md) for the 84 workflows, including five FinOps (Cloud Cost Management) workflows for anomaly investigation, recommendations, cost views, cost categories, and business value reviews. Skills, references, and templates are copied from [harness/harness-skills](https://github.com/harness/harness-skills); [skills-source.json](skills-source.json) records the exact revision and file hashes.
 
 The `configure-agent-pr-attestation` skill targets Claude Code hooks, not Antigravity hooks. Other workflows may require additional Harness modules, connectors, tools, and permissions stated in their prerequisites.
 
